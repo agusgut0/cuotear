@@ -22,10 +22,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "globals": "^17.14.0",
-    "html-validate": "^11.21.1",
+    "html-validate": "^11.23.0",
     "typescript": "^7.0.2"
   }
 }
