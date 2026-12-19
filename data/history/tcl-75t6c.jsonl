@@ -31,3 +31,7 @@
 {"t":"2026-12-18T21:55:22Z","tienda":"oncity","serie":"naranja:15","estado":"ok","total":199999900,"cuota":13333326,"n":15}
 {"t":"2026-12-18T21:55:22Z","tienda":"oncity","serie":"visa:15","estado":"cerrada"}
 {"t":"2026-12-18T21:55:22Z","tienda":"oncity","serie":"visa:18","estado":"ok","total":199999900,"cuota":11111105,"n":18}
+{"t":"2026-12-19T05:04:14Z","tienda":"oncity","serie":"mastercard:18","estado":"cerrada"}
+{"t":"2026-12-19T05:04:14Z","tienda":"oncity","serie":"mastercard:24","estado":"ok","total":199999900,"cuota":8333329,"n":24}
+{"t":"2026-12-19T05:04:14Z","tienda":"oncity","serie":"visa:18","estado":"cerrada"}
+{"t":"2026-12-19T05:04:14Z","tienda":"oncity","serie":"visa:24","estado":"ok","total":199999900,"cuota":8333329,"n":24}
